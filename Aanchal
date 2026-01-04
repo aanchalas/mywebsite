@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aanchal Soni - Cloud Cybersecurity Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Custom gradient text */
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, #2563eb, #06b6d4);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-bold text-xl tracking-tight text-slate-900">AS.</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-slate-600 hover:text-brand-600 px-3 py-2 text-sm font-medium transition-colors">About</a>
+                    <a href="#skills" class="text-slate-600 hover:text-brand-600 px-3 py-2 text-sm font-medium transition-colors">Skills</a>
+                    <a href="#experience" class="text-slate-600 hover:text-brand-600 px-3 py-2 text-sm font-medium transition-colors">Experience</a>
+                    <a href="#education" class="text-slate-600 hover:text-brand-600 px-3 py-2 text-sm font-medium transition-colors">Education</a>
+                </div>
+                <div>
+                    <a href="mailto:aanchalsoni56@gmail.com" class="bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-full text-sm font-medium transition-all shadow-md hover:shadow-lg flex items-center gap-2">
+                        <i data-lucide="mail" class="w-4 h-4"></i> Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 md:pt-32 md:pb-24 px-4 overflow-hidden relative">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <!-- Initials Avatar -->
+            <div class="w-24 h-24 bg-gradient-to-br from-brand-500 to-cyan-500 rounded-full mx-auto flex items-center justify-center shadow-xl mb-8 text-white text-3xl font-bold ring-4 ring-white">
+                AS
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4 text-slate-900">
+                Aanchal Soni
+            </h1>
+            <p class="text-xl md:text-2xl font-medium text-slate-500 mb-6 max-w-2xl mx-auto">
+                Cloud Cybersecurity & Cybersecurity Trainee
+            </p>
+            <div class="flex flex-wrap justify-center gap-2 mb-8 text-sm md:text-base text-slate-600">
+                <span class="bg-white border border-slate-200 px-3 py-1 rounded-full shadow-sm flex items-center gap-2">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-brand-500"></i> Google Certifications (Pursuing)
+                </span>
+                <span class="bg-white border border-slate-200 px-3 py-1 rounded-full shadow-sm flex items-center gap-2">
+                    <i data-lucide="cpu" class="w-4 h-4 text-brand-500"></i> AI Tools
+                </span>
+                <span class="bg-white border border-slate-200 px-3 py-1 rounded-full shadow-sm flex items-center gap-2">
+                    <i data-lucide="file-check" class="w-4 h-4 text-brand-500"></i> Compliance
+                </span>
+            </div>
+            
+            <div class="flex justify-center items-center gap-4 text-slate-500 mb-10">
+                <div class="flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i> Varanasi, Uttar Pradesh, India
+                </div>
+            </div>
+
+            <div class="flex justify-center gap-4">
+                <a href="https://www.linkedin.com/in/aanchal-soni-74996116b" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 rounded-lg shadow-sm hover:shadow-md hover:border-brand-300 transition-all">
+                    <i data-lucide="linkedin" class="w-5 h-5 text-[#0077b5] group-hover:scale-110 transition-transform"></i>
+                    <span class="font-medium text-slate-700">LinkedIn</span>
+                </a>
+                <button onclick="copyEmail()" class="group flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 rounded-lg shadow-sm hover:shadow-md hover:border-brand-300 transition-all">
+                    <i data-lucide="copy" class="w-5 h-5 text-slate-500 group-hover:text-brand-500 transition-colors"></i>
+                    <span class="font-medium text-slate-700">Copy Email</span>
+                </button>
+            </div>
+            <div id="copy-message" class="mt-2 text-sm text-green-600 opacity-0 transition-opacity">Email copied to clipboard!</div>
+        </div>
+        
+        <!-- Background decoration -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-100 rounded-full blur-3xl -z-10 opacity-50"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white border-y border-slate-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <h2 class="text-3xl font-bold mb-8 text-slate-900 flex items-center gap-3">
+                <span class="w-8 h-1 bg-brand-500 rounded-full block"></span>
+                About Me
+            </h2>
+            <div class="prose prose-lg text-slate-600 leading-relaxed max-w-none">
+                <p class="mb-4">
+                    I am a Cloud Cybersecurity and Cloud Security trainee currently transitioning into the IT domain with a strong foundation in operations, compliance, documentation, and training.
+                </p>
+                <p class="mb-4">
+                    My current focus is on building technical expertise through <strong>Google Cybersecurity</strong> and <strong>Google Cloud Cybersecurity</strong> certifications. I have gained hands-on exposure to cloud security fundamentals, IAM basics, risk awareness, and incident response.
+                </p>
+                <p>
+                    I am actively learning to leverage AI-powered tools for productivity, documentation, research, and security awareness. I am seeking entry-level or trainee opportunities in Cybersecurity, Cloud Support, IT Support, or Compliance, where I can apply my transferable experience from my previous management roles while growing my technical skillset.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <h2 class="text-3xl font-bold mb-10 text-slate-900 flex items-center gap-3">
+                <span class="w-8 h-1 bg-brand-500 rounded-full block"></span>
+                Skills & Expertise
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Technical Skills -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <h3 class="text-lg font-semibold mb-4 text-slate-800 flex items-center gap-2">
+                        <i data-lucide="code-2" class="w-5 h-5 text-brand-500"></i> Technical & Security
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-md text-sm font-medium">Cloud Security</span>
+                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-md text-sm font-medium">IAM Basics</span>
+                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-md text-sm font-medium">Incident Response</span>
+                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-md text-sm font-medium">Risk Awareness</span>
+                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-md text-sm font-medium">AI Tools</span>
+                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-md text-sm font-medium">IT Support</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <h3 class="text-lg font-semibold mb-4 text-slate-800 flex items-center gap-2">
+                        <i data-lucide="users" class="w-5 h-5 text-brand-500"></i> Professional
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-emerald-50 text-emerald-700 rounded-md text-sm font-medium">Communication</span>
+                        <span class="px-3 py-1 bg-emerald-50 text-emerald-700 rounded-md text-sm font-medium">Analytical Skills</span>
+                        <span class="px-3 py-1 bg-emerald-50 text-emerald-700 rounded-md text-sm font-medium">CRM</span>
+                        <span class="px-3 py-1 bg-emerald-50 text-emerald-700 rounded-md text-sm font-medium">Documentation</span>
+                        <span class="px-3 py-1 bg-emerald-50 text-emerald-700 rounded-md text-sm font-medium">Operations</span>
+                        <span class="px-3 py-1 bg-emerald-50 text-emerald-700 rounded-md text-sm font-medium">Compliance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <h2 class="text-3xl font-bold mb-10 text-slate-900 flex items-center gap-3">
+                <span class="w-8 h-1 bg-brand-500 rounded-full block"></span>
+                Experience
+            </h2>
+            
+            <div class="relative border-l-2 border-slate-200 ml-3 space-y-12">
+                <!-- Item 1 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-white border-4 border-brand-500"></div>
+                    
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-2">
+                        <h3 class="text-xl font-bold text-slate-900">HR Manager</h3>
+                        <span class="text-sm font-medium text-slate-500 bg-slate-100 px-3 py-1 rounded-full mt-2 sm:mt-0 inline-block w-fit">
+                            Feb 2021 - Mar 2024
+                        </span>
+                    </div>
+                    
+                    <div class="text-lg font-medium text-brand-600 mb-1">Dalimss Sunbeam School - India</div>
+                    <div class="text-sm text-slate-500 mb-4 flex items-center gap-1">
+                        <i data-lucide="map-pin" class="w-3 h-3"></i> Varanasi, Uttar Pradesh
+                    </div>
+                    
+                    <p class="text-slate-600 leading-relaxed">
+                        Managed human resources operations for 3 years and 2 months. Leveraged strong foundation in operations, compliance, documentation, and training to ensure smooth organizational workflows. Developed skills in customer relationship management (CRM) and effective communication.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <h2 class="text-3xl font-bold mb-10 text-slate-900 flex items-center gap-3">
+                <span class="w-8 h-1 bg-brand-500 rounded-full block"></span>
+                Education
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- MBA -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-200">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                        <i data-lucide="graduation-cap" class="w-6 h-6 text-indigo-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-1">Master of Business Administration (MBA)</h3>
+                    <p class="text-brand-600 font-medium text-sm mb-2">Subharti University</p>
+                    <p class="text-slate-500 text-sm mb-4">Finance & Human Resources Management</p>
+                    <div class="text-xs text-slate-400 font-medium uppercase tracking-wide">
+                        Aug 2018 - Oct 2020
+                    </div>
+                </div>
+
+                <!-- BCom -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-200">
+                    <div class="w-12 h-12 bg-cyan-100 rounded-lg flex items-center justify-center mb-4">
+                        <i data-lucide="book-open" class="w-6 h-6 text-cyan-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-1">Bachelor of Commerce (BCom)</h3>
+                    <p class="text-brand-600 font-medium text-sm mb-2">Microtek College of Management and Technology</p>
+                    <p class="text-slate-500 text-sm mb-4">Finance and Financial Management Services</p>
+                    <div class="text-xs text-slate-400 font-medium uppercase tracking-wide">
+                        2015 - 2018
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold mb-6">Let's Connect</h2>
+            <p class="text-slate-400 mb-8 max-w-lg mx-auto">
+                I am currently seeking opportunities in Cybersecurity, Cloud Support, IT Support, or Compliance. Feel free to reach out!
+            </p>
+            
+            <div class="flex justify-center gap-6 mb-12">
+                <a href="mailto:aanchalsoni56@gmail.com" class="hover:text-brand-400 transition-colors">
+                    <i data-lucide="mail" class="w-6 h-6"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/aanchal-soni-74996116b" class="hover:text-brand-400 transition-colors">
+                    <i data-lucide="linkedin" class="w-6 h-6"></i>
+                </a>
+            </div>
+            
+            <div class="pt-8 border-t border-slate-800 text-sm text-slate-500">
+                &copy; <span id="year"></span> Aanchal Soni. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Set Current Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Copy Email Function
+        function copyEmail() {
+            const email = "aanchalsoni56@gmail.com";
+            
+            // Modern Clipboard API with fallback
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(email).then(showSuccess);
+            } else {
+                // Fallback for older browsers
+                const textArea = document.createElement("textarea");
+                textArea.value = email;
+                textArea.style.position = "fixed";
+                textArea.style.left = "-9999px";
+                document.body.appendChild(textArea);
+                textArea.focus();
+                textArea.select();
+                try {
+                    document.execCommand('copy');
+                    showSuccess();
+                } catch (err) {
+                    console.error('Unable to copy', err);
+                }
+                document.body.removeChild(textArea);
+            }
+        }
+
+        function showSuccess() {
+            const msg = document.getElementById('copy-message');
+            msg.style.opacity = '1';
+            setTimeout(() => {
+                msg.style.opacity = '0';
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
